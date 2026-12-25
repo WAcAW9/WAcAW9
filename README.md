@@ -56,7 +56,7 @@ Here are some ideas to get you started:
 2025.11 ~ 2025.12    글터(Geulter) - LLM 프로젝트 경진대회 동상 수상
 2026.03 ~ 2026.08    UMC 10기 - 안드로이드(Kotlin) 파트 수료
 2026.07 ~ 2026.10    Prography 11기 - 모바일(Flutter) 파트 수료
-2026.03 ~            멋쟁이사자들 14기 - 백엔드(Spring) 파트
+2026.03 ~ 2026.12    멋쟁이사자들 14기 - 백엔드(Spring) 파트
 ```
 ---
 
